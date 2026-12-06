@@ -13,3 +13,4 @@ is the website version if u dont trust exe files
 you need an internet connection (hard in this outages lol) to get the physics libary running
 also i added a couple more things to the web version
 go play
+mostly recommended on pc or an ipad for the size
